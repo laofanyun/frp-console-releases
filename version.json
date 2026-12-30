@@ -1,0 +1,5 @@
+{
+  "repository": "laofanyun/frp-console-releases",
+  "version": "1.2.2",
+  "notes": "控制台更新检查和下载入口已切换到成品发布仓库。FRP 内核版本仍在内核中心单独管理。"
+}
